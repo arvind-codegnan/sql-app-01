@@ -22,7 +22,7 @@ Learners will practise:
 - inserting `NULL` values where appropriate; and
 - inserting decimal and date values correctly.
 
-## Environment and Safety Rules
+## Rules
 
 - Use only `INT`, `VARCHAR`, `DECIMAL`, and `DATE` for column definitions.
 - Do not define any constraints.
