@@ -48,7 +48,7 @@ Learners will practise:
 
 # 1. Product Catalogue
 
-**Suggested table:** `products`
+**Table:** `products`
 
 ## Scenario
 
@@ -100,7 +100,7 @@ Use the following sample data:
 
 # 2. Employee Information
 
-**Suggested table:** `employees`
+**Table:** `employees`
 
 ## Scenario
 
@@ -153,7 +153,7 @@ Use the following sample data:
 
 # 3. Student Marks Register
 
-**Suggested table:** `student_marks`
+**Table:** `student_marks`
 
 ## Scenario
 
@@ -206,7 +206,7 @@ Use the following sample data:
 
 # 4. Bank Account Register
 
-**Suggested table:** `bank_accounts`
+**Table:** `bank_accounts`
 
 ## Scenario
 
@@ -259,7 +259,7 @@ Use the following sample data:
 
 # 5. Real Estate Property Register
 
-**Suggested table:** `properties`
+**Table:** `properties`
 
 ## Scenario
 
@@ -312,7 +312,7 @@ Use the following sample data:
 
 # 6. Hotel Reservation Register
 
-**Suggested table:** `hotel_reservations`
+**Table:** `hotel_reservations`
 
 ## Scenario
 
@@ -366,7 +366,7 @@ Use the following sample data:
 
 # 7. Vehicle Sales Register
 
-**Suggested table:** `vehicle_sales`
+**Table:** `vehicle_sales`
 
 ## Scenario
 
@@ -421,7 +421,7 @@ Use the following sample data:
 
 # 8. Medical Appointment Register
 
-**Suggested table:** `medical_appointments`
+**Table:** `medical_appointments`
 
 ## Scenario
 
@@ -475,7 +475,7 @@ Use the following fictional sample data:
 
 # 9. Training Course Fee Register
 
-**Suggested table:** `training_courses`
+**Table:** `training_courses`
 
 ## Scenario
 
@@ -529,7 +529,7 @@ Use the following sample data:
 
 # 10. Online Order Register
 
-**Suggested table:** `orders`
+**Table:** `orders`
 
 ## Scenario
 
