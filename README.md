@@ -1,6 +1,6 @@
 # CDG-HYD-DA-026
 
-## SQL Exercises — CREATE TABLE and INSERT
+## SQL Exercises on CREATE TABLE and INSERT
 
 This pack contains 10 standalone-table exercises. Each table uses only the following MySQL data types:
 
