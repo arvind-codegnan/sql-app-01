@@ -71,7 +71,7 @@ An online shopping application needs a table to maintain information about the p
 
 ## A. CREATE Exercises
 
-1. **PRD-C1:** Create a table named `products` using the column requirements provided above.
+1. Create a table named `products` using the column requirements provided above.
 2. Make sure that all columns use the specified data types.
 3. Do not define any constraints.
 4. Inspect the table structure using `DESCRIBE`.
@@ -89,10 +89,10 @@ Use the following sample data:
 | 104 | Notebook | Stationery | Paper Products | Classmate | 75.50 | 0.00 | 500 | 2026-04-01 | NULL |
 | 105 | Printer | Electronics | Printers | HP | 14500.00 | 7.25 | 18 | 2026-05-20 | NULL |
 
-1. **PRD-I1:** Insert the laptop record using an explicit column list.
-2. **PRD-I2:** Insert the wireless mouse and office chair using one multi-row INSERT statement.
-3. **PRD-I3:** Insert the notebook record.
-4. **PRD-I4:** Insert the printer record.
+1. Insert the laptop record using an explicit column list.
+2. Insert the wireless mouse and office chair using one multi-row INSERT statement.
+3. Insert the notebook record.
+4. Insert the printer record.
 5. Insert one additional product of your choice.
 6. Retrieve all records using `SELECT * FROM products`.
 
@@ -124,7 +124,7 @@ An organisation needs a table to maintain basic employee information, including 
 
 ## A. CREATE Exercises
 
-1. **EMP-C1:** Create a table named `employees` using the column requirements.
+1. Create a table named `employees` using the column requirements.
 2. Use appropriate data types and sizes as specified.
 3. Do not define any constraints.
 4. Inspect the table structure using `DESCRIBE`.
@@ -142,10 +142,10 @@ Use the following sample data:
 | 1004 | Sneha | Rao | sneha@example.test | 9876501004 | IT | QA Engineer | 42000.00 | 8.00 | 2024-03-12 | 2000-02-25 |
 | 1005 | Rahul | Verma | rahul@example.test | 9876501005 | Sales | Sales Executive | 30000.00 | 12.50 | 2025-07-01 | 2001-06-30 |
 
-1. **EMP-I1:** Insert the first employee using an explicit column list.
-2. **EMP-I2:** Insert the second and third employees using a single multi-row INSERT statement.
-3. **EMP-I3:** Insert the fourth employee.
-4. **EMP-I4:** Insert the fifth employee.
+1. Insert the first employee using an explicit column list.
+2. Insert the second and third employees using a single multi-row INSERT statement.
+3. Insert the fourth employee.
+4. Insert the fifth employee.
 5. Insert one additional employee with a salary containing decimal values.
 6. Retrieve all employee records.
 
@@ -176,7 +176,7 @@ A college needs a table to maintain student information and marks obtained in di
 
 ## A. CREATE Exercises
 
-1. **STM-C1:** Create a table named `student_marks`.
+1. Create a table named `student_marks`.
 2. Use `INT` for identifiers and semester number.
 3. Use `DECIMAL` for all marks and percentage columns.
 4. Use `DATE` for the examination date.
@@ -195,10 +195,10 @@ Use the following sample data:
 | 204 | Naveen | BCA | Web Technology | 3 | 18.00 | 55.50 | 73.50 | 73.50 | 2026-04-18 |
 | 205 | Pooja | BSc Computer Science | Database Systems | 4 | 25.00 | 70.00 | 95.00 | 95.00 | 2026-04-20 |
 
-1. **STM-I1:** Insert the first student record.
-2. **STM-I2:** Insert the second and third student records using one multi-row INSERT statement.
-3. **STM-I3:** Insert the fourth student record.
-4. **STM-I4:** Insert the fifth student record.
+1. Insert the first student record.
+2. Insert the second and third student records using one multi-row INSERT statement.
+3. Insert the fourth student record.
+4. Insert the fifth student record.
 5. Insert one additional student record with marks containing decimal values.
 6. Retrieve all student marks using `SELECT *`.
 
@@ -229,7 +229,7 @@ A bank needs a table to maintain basic customer account information, including a
 
 ## A. CREATE Exercises
 
-1. **BNK-C1:** Create a table named `bank_accounts`.
+1. Create a table named `bank_accounts`.
 2. Use `VARCHAR` for account numbers and IFSC codes.
 3. Use `DECIMAL` for all monetary and percentage values.
 4. Use `DATE` for the account opening date.
@@ -248,10 +248,10 @@ Use the following sample data:
 | 304 | 100000123459 | Lakshmi Devi | FIXED_DEPOSIT | Gachibowli | BANK0001004 | 100000.00 | 108500.00 | 6.75 | 2024-02-01 |
 | 305 | 100000123460 | Ajay Singh | SAVINGS | Miyapur | BANK0001005 | 20000.00 | 22500.25 | 3.50 | 2025-08-12 |
 
-1. **BNK-I1:** Insert the first bank account.
-2. **BNK-I2:** Insert the second and third accounts using one multi-row INSERT statement.
-3. **BNK-I3:** Insert the fourth account.
-4. **BNK-I4:** Insert the fifth account.
+1. Insert the first bank account.
+2. Insert the second and third accounts using one multi-row INSERT statement.
+3. Insert the fourth account.
+4. Insert the fifth account.
 5. Insert one additional account with an initial deposit containing decimal values.
 6. Retrieve all account records.
 
@@ -282,7 +282,7 @@ A real estate agency needs a table to maintain details of residential and commer
 
 ## A. CREATE Exercises
 
-1. **PRP-C1:** Create a table named `properties`.
+1. Create a table named `properties`.
 2. Use `DECIMAL` for property area, price, and monthly rent.
 3. Use `INT` for property ID and number of bedrooms.
 4. Use `DATE` for the availability date.
@@ -301,10 +301,10 @@ Use the following sample data:
 | 404 | Business Square | COMMERCIAL | Banjara Hills | Hyderabad | 3200.00 | 18000000.00 | 75000.00 | 0 | 2026-04-01 |
 | 405 | Lake View Homes | APARTMENT | Whitefield | Bengaluru | 1100.00 | 5800000.00 | 18000.00 | 2 | 2026-05-15 |
 
-1. **PRP-I1:** Insert the first property.
-2. **PRP-I2:** Insert the second and third properties using one multi-row INSERT statement.
-3. **PRP-I3:** Insert the fourth property.
-4. **PRP-I4:** Insert the fifth property.
+1. Insert the first property.
+2. Insert the second and third properties using one multi-row INSERT statement.
+3. Insert the fourth property.
+4. Insert the fifth property.
 5. Insert one additional property with an area containing decimal values.
 6. Retrieve all property records.
 
@@ -336,7 +336,7 @@ A hotel needs a table to maintain guest reservation information, including room 
 
 ## A. CREATE Exercises
 
-1. **HTL-C1:** Create a table named `hotel_reservations`.
+1. Create a table named `hotel_reservations`.
 2. Use `INT` for reservation ID, room number, and number of guests.
 3. Use `DECIMAL` for room price and total amount.
 4. Use `DATE` for check-in and check-out dates.
@@ -355,10 +355,10 @@ Use the following sample data:
 | 504 | Meera Nair | meera@example.test | 9876502004 | DELUXE | 103 | 2 | 3500.00 | 10500.00 | 2026-10-15 | 2026-10-18 |
 | 505 | Karthik Rao | karthik@example.test | 9876502005 | STANDARD | 104 | 2 | 2200.00 | 6600.00 | 2026-10-20 | 2026-10-23 |
 
-1. **HTL-I1:** Insert the first reservation.
-2. **HTL-I2:** Insert the second and third reservations using one multi-row INSERT statement.
-3. **HTL-I3:** Insert the fourth reservation.
-4. **HTL-I4:** Insert the fifth reservation.
+1. Insert the first reservation.
+2. Insert the second and third reservations using one multi-row INSERT statement.
+3. Insert the fourth reservation.
+4. Insert the fifth reservation.
 5. Insert one additional reservation with a different room type.
 6. Retrieve all reservation records.
 
@@ -390,7 +390,7 @@ An automobile dealership needs a table to maintain details of vehicles sold to c
 
 ## A. CREATE Exercises
 
-1. **VEH-C1:** Create a table named `vehicle_sales`.
+1. Create a table named `vehicle_sales`.
 2. Use `VARCHAR` for vehicle registration numbers.
 3. Use `DECIMAL` for all price-related columns.
 4. Use `INT` for sale ID and manufacturing year.
@@ -410,10 +410,10 @@ Use the following sample data:
 | 604 | KA03GH3456 | Honda | City | SEDAN | Neha Sharma | 1400000.00 | 60000.00 | 1340000.00 | 2026 | 2026-07-12 |
 | 605 | AP09JK7890 | Royal Enfield | Classic 350 | MOTORCYCLE | Rahul Das | 220000.00 | 5000.00 | 215000.00 | 2025 | 2026-08-05 |
 
-1. **VEH-I1:** Insert the first vehicle sale.
-2. **VEH-I2:** Insert the second and third vehicle sales using one multi-row INSERT statement.
-3. **VEH-I3:** Insert the fourth vehicle sale.
-4. **VEH-I4:** Insert the fifth vehicle sale.
+1. Insert the first vehicle sale.
+2. Insert the second and third vehicle sales using one multi-row INSERT statement.
+3. Insert the fourth vehicle sale.
+4. Insert the fifth vehicle sale.
 5. Insert one additional vehicle sale with decimal values for the selling price.
 6. Retrieve all vehicle sales.
 
@@ -445,7 +445,7 @@ A clinic needs a table to maintain patient appointment details, including consul
 
 ## A. CREATE Exercises
 
-1. **MED-C1:** Create a table named `medical_appointments`.
+1. Create a table named `medical_appointments`.
 2. Use `INT` for appointment ID and patient age.
 3. Use `DECIMAL` for consultation and medicine charges.
 4. Use `DATE` for appointment and next visit dates.
@@ -464,10 +464,10 @@ Use the following fictional sample data:
 | 704 | Meena | 55 | Female | Dr. Lakshmi | Orthopaedics | REGULAR | 900.00 | 600.00 | 2026-09-05 | 2026-09-19 |
 | 705 | Arjun | 19 | Male | Dr. Anil | General Medicine | FOLLOW_UP | 500.00 | 100.00 | 2026-09-06 | NULL |
 
-1. **MED-I1:** Insert the first patient appointment.
-2. **MED-I2:** Insert the second and third appointments using one multi-row INSERT statement.
-3. **MED-I3:** Insert the fourth appointment.
-4. **MED-I4:** Insert the fifth appointment.
+1. Insert the first patient appointment.
+2. Insert the second and third appointments using one multi-row INSERT statement.
+3. Insert the fourth appointment.
+4. Insert the fifth appointment.
 5. Insert one additional appointment with a consultation fee containing decimal values.
 6. Retrieve all appointment records.
 
@@ -499,7 +499,7 @@ A training institute needs a table to maintain the details of training courses, 
 
 ## A. CREATE Exercises
 
-1. **TRN-C1:** Create a table named `training_courses`.
+1. Create a table named `training_courses`.
 2. Use `INT` for course ID and duration.
 3. Use `DECIMAL` for course fee, registration fee, and discount percentage.
 4. Use `DATE` for start and end dates.
@@ -518,10 +518,10 @@ Use the following sample data:
 | 804 | Manual Testing | Testing | Neha Reddy | ONLINE | 20 | 9000.00 | 750.00 | 7.50 | 2026-11-10 | 2026-11-29 |
 | 805 | Spring Boot | Framework | Arjun Das | CLASSROOM | 20 | 14000.00 | 1200.00 | 8.00 | 2026-12-01 | 2026-12-20 |
 
-1. **TRN-I1:** Insert the Core Java course.
-2. **TRN-I2:** Insert the Advanced Java and MySQL courses using one multi-row INSERT statement.
-3. **TRN-I3:** Insert the Manual Testing course.
-4. **TRN-I4:** Insert the Spring Boot course.
+1. Insert the Core Java course.
+2. Insert the Advanced Java and MySQL courses using one multi-row INSERT statement.
+3. Insert the Manual Testing course.
+4. Insert the Spring Boot course.
 5. Insert one additional course with a different training mode.
 6. Retrieve all course records.
 
@@ -554,7 +554,7 @@ An e-commerce application needs a table to maintain customer orders, including o
 
 ## A. CREATE Exercises
 
-1. **ORD-C1:** Create a table named `orders`.
+1. Create a table named `orders`.
 2. Use `INT` for order ID and quantity.
 3. Use `VARCHAR` for order number, customer details, and product name.
 4. Use `DECIMAL` for all monetary amounts.
@@ -574,10 +574,10 @@ Use the following sample data:
 | 904 | ORD-2026-004 | Meena Sharma | meena@example.test | Printer | 2 | 14500.00 | 29000.00 | 1000.00 | 5040.00 | 33040.00 | 2026-09-05 |
 | 905 | ORD-2026-005 | Rahul Verma | rahul@example.test | Notebook | 10 | 75.50 | 755.00 | 25.00 | 131.40 | 861.40 | 2026-09-06 |
 
-1. **ORD-I1:** Insert the first order using an explicit column list.
-2. **ORD-I2:** Insert the second and third orders using one multi-row INSERT statement.
-3. **ORD-I3:** Insert the fourth order.
-4. **ORD-I4:** Insert the fifth order.
+1. Insert the first order using an explicit column list.
+2. Insert the second and third orders using one multi-row INSERT statement.
+3. Insert the fourth order.
+4. Insert the fifth order.
 5. Insert one additional order with decimal values in the unit price and final amount.
 6. Retrieve all order records.
 
