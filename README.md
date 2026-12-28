@@ -585,15 +585,15 @@ Use the following sample data:
 
 # Submission Checklist
 
-- [ ] All 10 tables were created successfully.
-- [ ] Only `INT`, `VARCHAR`, `DECIMAL`, and `DATE` data types were used.
-- [ ] No constraints were defined.
-- [ ] Appropriate `VARCHAR` lengths were selected.
-- [ ] Appropriate `DECIMAL` precision and scale were selected.
-- [ ] Date values were supplied in `YYYY-MM-DD` format.
-- [ ] Single-row INSERT statements were completed.
-- [ ] Multi-row INSERT statements were completed.
-- [ ] Explicit column lists were used in INSERT statements.
-- [ ] Decimal values were inserted correctly.
-- [ ] NULL values were inserted where appropriate.
+[ ] All 10 tables were created successfully.
+[ ] Only `INT`, `VARCHAR`, `DECIMAL`, and `DATE` data types were used.
+[ ] No constraints were defined.
+[ ] Appropriate `VARCHAR` lengths were selected.
+[ ] Appropriate `DECIMAL` precision and scale were selected.
+[ ] Date values were supplied in `YYYY-MM-DD` format.
+[ ] Single-row INSERT statements were completed.
+[ ] Multi-row INSERT statements were completed.
+[ ] Explicit column lists were used in INSERT statements.
+[ ] Decimal values were inserted correctly.
+ [ ] NULL values were inserted where appropriate.
 - [ ] All inserted records were verified using SELECT statements.
