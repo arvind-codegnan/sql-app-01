@@ -600,7 +600,7 @@ Use the following sample data:
 
 ---
 
-## Submission
+# Submission
 1. Create a file and save all the SQL commands in it:
 `your-name-sql-app-01-solution.sql`
 
@@ -609,6 +609,6 @@ Use the following sample data:
 
 ---
 
-## Prerequisites
-1. MySQL Database Server 9.7.0
-2. MySQL Workbench 8.0.47
+# Softwares
+1. MySQL Database Server 9.7
+2. MySQL Workbench 8.0
