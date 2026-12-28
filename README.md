@@ -595,5 +595,20 @@ Use the following sample data:
 [ ] Multi-row INSERT statements were completed.
 [ ] Explicit column lists were used in INSERT statements.
 [ ] Decimal values were inserted correctly.
- [ ] NULL values were inserted where appropriate.
-- [ ] All inserted records were verified using SELECT statements.
+[ ] NULL values were inserted where appropriate.
+[ ] All inserted records were verified using SELECT statements.
+
+---
+
+## Submission
+1. Create a file and save all the SQL commands in it:
+`your-name-sql-app-01-solution.sql`
+
+2. Upload the file to the sql-app-01-solutions folder in the shared Google Drive:
+`CDG-HYD-DA-026 -> Classroom Assignments -> sql-app-01-solutions`
+
+---
+
+## Prerequisites
+1. MySQL Database Server 9.7.0
+2. MySQL Workbench 8.0.47
