@@ -1,6 +1,6 @@
-# CDG-HYD-JFS-060
+# CDG-HYD-DA-026
 
-## SQL Exercise Pack 2 — CREATE TABLE and INSERT
+## SQL Exercises — CREATE TABLE and INSERT
 
 This pack contains 10 standalone-table exercises. Each table uses only the following MySQL data types:
 
