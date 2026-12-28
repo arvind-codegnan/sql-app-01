@@ -28,7 +28,7 @@ Learners will practise:
 - Do not define any constraints.
 - Do not use `PRIMARY KEY`, `FOREIGN KEY`, `UNIQUE`, `NOT NULL`, `DEFAULT`, or `AUTO_INCREMENT`.
 - All columns must be nullable.
-- Supply values explicitly when inserting sample records.
+- Use explicit column lists in INSERT statements.
 - Use the date format `'YYYY-MM-DD'`.
 - Use decimal values for monetary amounts, percentages, and measurements where appropriate.
 - Do not use any additional data types.
@@ -89,7 +89,7 @@ Use the following sample data:
 | 104 | Notebook | Stationery | Paper Products | Classmate | 75.50 | 0.00 | 500 | 2026-04-01 | NULL |
 | 105 | Printer | Electronics | Printers | HP | 14500.00 | 7.25 | 18 | 2026-05-20 | NULL |
 
-1. Insert the laptop record using an explicit column list.
+1. Insert the laptop record.
 2. Insert the wireless mouse and office chair using one multi-row INSERT statement.
 3. Insert the notebook record.
 4. Insert the printer record.
@@ -142,7 +142,7 @@ Use the following sample data:
 | 1004 | Sneha | Rao | sneha@example.test | 9876501004 | IT | QA Engineer | 42000.00 | 8.00 | 2024-03-12 | 2000-02-25 |
 | 1005 | Rahul | Verma | rahul@example.test | 9876501005 | Sales | Sales Executive | 30000.00 | 12.50 | 2025-07-01 | 2001-06-30 |
 
-1. Insert the first employee using an explicit column list.
+1. Insert the first employee.
 2. Insert the second and third employees using a single multi-row INSERT statement.
 3. Insert the fourth employee.
 4. Insert the fifth employee.
@@ -574,7 +574,7 @@ Use the following sample data:
 | 904 | ORD-2026-004 | Meena Sharma | meena@example.test | Printer | 2 | 14500.00 | 29000.00 | 1000.00 | 5040.00 | 33040.00 | 2026-09-05 |
 | 905 | ORD-2026-005 | Rahul Verma | rahul@example.test | Notebook | 10 | 75.50 | 755.00 | 25.00 | 131.40 | 861.40 | 2026-09-06 |
 
-1. Insert the first order using an explicit column list.
+1. Insert the first order.
 2. Insert the second and third orders using one multi-row INSERT statement.
 3. Insert the fourth order.
 4. Insert the fifth order.
